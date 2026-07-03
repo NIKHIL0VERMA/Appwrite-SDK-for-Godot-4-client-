@@ -1,4 +1,3 @@
-# Client
 extends RefCounted
 
 signal on_progress(progress: float, total_size: int, uploaded_size: int)
@@ -47,10 +46,6 @@ func set_project(value: String) -> RefCounted:
     _global_headers['x-appwrite-project'] = value
     return self
 
-func set_key(value: String) -> RefCounted:
-    _global_headers['x-appwrite-key'] = value
-    return self
-
 func set_jwt(value: String) -> RefCounted:
     _global_headers['x-appwrite-jwt'] = value
     return self
@@ -59,20 +54,16 @@ func set_locale(value: String) -> RefCounted:
     _global_headers['x-appwrite-locale'] = value
     return self
 
-func set_mode(value: String) -> RefCounted:
-    _global_headers['x-appwrite-mode'] = value
-    return self
-
-func set_cookie(value: String) -> RefCounted:
-    _global_headers['cookie'] = value
-    return self
-
 func set_session(value: String) -> RefCounted:
     _global_headers['x-appwrite-session'] = value
     return self
 
 func set_dev_key(value: String) -> RefCounted:
     _global_headers['x-appwrite-dev-key'] = value
+    return self
+
+func set_cookie(value: String) -> RefCounted:
+    _global_headers['cookie'] = value
     return self
 
 func set_impersonate_user_id(value: String) -> RefCounted:
@@ -85,10 +76,6 @@ func set_impersonate_user_email(value: String) -> RefCounted:
 
 func set_impersonate_user_phone(value: String) -> RefCounted:
     _global_headers['x-appwrite-impersonate-user-phone'] = value
-    return self
-
-func set_platform(value: String) -> RefCounted:
-    _global_headers['x-appwrite-platform'] = value
     return self
 
 func call_web_api(method: String, path: String = "", params: Dictionary = {}) -> Dictionary:

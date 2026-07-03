@@ -2,246 +2,6 @@ extends "../utils/service.gd"
 ## The Storage service allows you to manage your project files.
 
 
-## Get a list of all the storage buckets. You can use the query params to filter your results.[br]
-##[br]
-## Parameters:[br]
-## - [param queries] [Array]: Array of query strings generated using the Query class provided by the SDK. [Learn more about queries](https://appwrite.io/docs/queries). Maximum of 100 queries are allowed, each 4096 characters long. You may filter on the following attributes: enabled, name, fileSecurity, maximumFileSize, encryption, antivirus, transformations[br]
-## - [param search] [String]: Search term to filter your list results. Max length: 256 chars.[br]
-## - [param total] [bool]: When set to false, the total count returned will be 0 and will not be calculated.[br]
-##[br]
-## Returns:[br]
-## - [AppwriteBucketList] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func list_buckets(queries: Variant = null, search: Variant = null, total: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if queries != null and not queries is Array:
-        return AppwriteException.new("Invalid type for parameter 'queries'. Expected Array.", 0, "argument_error", "")
-    if search != null and not search is String:
-        return AppwriteException.new("Invalid type for parameter 'search'. Expected String.", 0, "argument_error", "")
-    if total != null and not total is bool:
-        return AppwriteException.new("Invalid type for parameter 'total'. Expected bool.", 0, "argument_error", "")
-
-    var _path := '/storage/buckets'
-
-    var _params := {}
-    if queries != null:
-        _params['queries'] = queries
-    if search != null:
-        _params['search'] = search
-    if total != null:
-        _params['total'] = total
-
-    var _headers := {
-    }
-
-    var model_script = AppwriteBucketList
-
-    return await _call('get', _path, _headers, _params, model_script)
-
-
-## Create a new storage bucket.[br]
-##[br]
-## Parameters:[br]
-## - [param bucket_id] [String]: Unique Id. Choose a custom ID or generate a random ID with `ID.unique()`. Valid chars are a-z, A-Z, 0-9, period, hyphen, and underscore. Can&#039;t start with a special char. Max length is 36 chars.[br]
-## - [param xname] [String]: Bucket name[br]
-## - [param permissions] [Array]: An array of permission strings. By default, no user is granted with any permissions. [Learn more about permissions](https://appwrite.io/docs/permissions).[br]
-## - [param file_security] [bool]: Enables configuring permissions for individual file. A user needs one of file or bucket level permissions to access a file. [Learn more about permissions](https://appwrite.io/docs/permissions).[br]
-## - [param enabled] [bool]: Is bucket enabled? When set to &#039;disabled&#039;, users cannot access the files in this bucket but Server SDKs with and API key can still access the bucket. No files are lost when this is toggled.[br]
-## - [param maximum_file_size] [int]: Maximum file size allowed in bytes. Maximum allowed value is 0B.[br]
-## - [param allowed_file_extensions] [Array]: Allowed file extensions. Maximum of 100 extensions are allowed, each 64 characters long.[br]
-## - [param compression] [String]: Compression algorithm chosen for compression. Can be one of none,  [gzip](https://en.wikipedia.org/wiki/Gzip), or [zstd](https://en.wikipedia.org/wiki/Zstd), For file size above 20MB compression is skipped even if it&#039;s enabled[br]
-## - [param encryption] [bool]: Is encryption enabled? For file size above 20MB encryption is skipped even if it&#039;s enabled[br]
-## - [param antivirus] [bool]: Is virus scanning enabled? For file size above 20MB AntiVirus scanning is skipped even if it&#039;s enabled[br]
-## - [param transformations] [bool]: Are image transformations enabled?[br]
-##[br]
-## Returns:[br]
-## - [AppwriteBucket] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func create_bucket(bucket_id: String, xname: String, permissions: Variant = null, file_security: Variant = null, enabled: Variant = null, maximum_file_size: Variant = null, allowed_file_extensions: Variant = null, compression: Variant = null, encryption: Variant = null, antivirus: Variant = null, transformations: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if permissions != null and not permissions is Array:
-        return AppwriteException.new("Invalid type for parameter 'permissions'. Expected Array.", 0, "argument_error", "")
-    if file_security != null and not file_security is bool:
-        return AppwriteException.new("Invalid type for parameter 'file_security'. Expected bool.", 0, "argument_error", "")
-    if enabled != null and not enabled is bool:
-        return AppwriteException.new("Invalid type for parameter 'enabled'. Expected bool.", 0, "argument_error", "")
-    if maximum_file_size != null and not maximum_file_size is int:
-        return AppwriteException.new("Invalid type for parameter 'maximum_file_size'. Expected int.", 0, "argument_error", "")
-    if allowed_file_extensions != null and not allowed_file_extensions is Array:
-        return AppwriteException.new("Invalid type for parameter 'allowed_file_extensions'. Expected Array.", 0, "argument_error", "")
-    if compression != null and not compression is String:
-        return AppwriteException.new("Invalid type for parameter 'compression'. Expected String.", 0, "argument_error", "")
-    if encryption != null and not encryption is bool:
-        return AppwriteException.new("Invalid type for parameter 'encryption'. Expected bool.", 0, "argument_error", "")
-    if antivirus != null and not antivirus is bool:
-        return AppwriteException.new("Invalid type for parameter 'antivirus'. Expected bool.", 0, "argument_error", "")
-    if transformations != null and not transformations is bool:
-        return AppwriteException.new("Invalid type for parameter 'transformations'. Expected bool.", 0, "argument_error", "")
-
-    var _path := '/storage/buckets'
-
-    var _params := {}
-    _params['bucketId'] = bucket_id
-    _params['name'] = xname
-    if permissions != null:
-        _params['permissions'] = permissions
-    if file_security != null:
-        _params['fileSecurity'] = file_security
-    if enabled != null:
-        _params['enabled'] = enabled
-    if maximum_file_size != null:
-        _params['maximumFileSize'] = maximum_file_size
-    if allowed_file_extensions != null:
-        _params['allowedFileExtensions'] = allowed_file_extensions
-    if compression != null:
-        _params['compression'] = compression
-    if encryption != null:
-        _params['encryption'] = encryption
-    if antivirus != null:
-        _params['antivirus'] = antivirus
-    if transformations != null:
-        _params['transformations'] = transformations
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = AppwriteBucket
-
-    return await _call('post', _path, _headers, _params, model_script)
-
-
-## Get a storage bucket by its unique ID. This endpoint response returns a JSON object with the storage bucket metadata.[br]
-##[br]
-## Parameters:[br]
-## - [param bucket_id] [String]: Bucket unique ID.[br]
-##[br]
-## Returns:[br]
-## - [AppwriteBucket] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func get_bucket(bucket_id: String) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-
-    var _path := '/storage/buckets/{bucketId}'
-    _path = _path.replace('{bucketId}', str(bucket_id))
-
-    var _params := {}
-
-    var _headers := {
-    }
-
-    var model_script = AppwriteBucket
-
-    return await _call('get', _path, _headers, _params, model_script)
-
-
-## Update a storage bucket by its unique ID.[br]
-##[br]
-## Parameters:[br]
-## - [param bucket_id] [String]: Bucket unique ID.[br]
-## - [param xname] [String]: Bucket name[br]
-## - [param permissions] [Array]: An array of permission strings. By default, the current permissions are inherited. [Learn more about permissions](https://appwrite.io/docs/permissions).[br]
-## - [param file_security] [bool]: Enables configuring permissions for individual file. A user needs one of file or bucket level permissions to access a file. [Learn more about permissions](https://appwrite.io/docs/permissions).[br]
-## - [param enabled] [bool]: Is bucket enabled? When set to &#039;disabled&#039;, users cannot access the files in this bucket but Server SDKs with and API key can still access the bucket. No files are lost when this is toggled.[br]
-## - [param maximum_file_size] [int]: Maximum file size allowed in bytes. Maximum allowed value is 0B.[br]
-## - [param allowed_file_extensions] [Array]: Allowed file extensions. Maximum of 100 extensions are allowed, each 64 characters long.[br]
-## - [param compression] [String]: Compression algorithm chosen for compression. Can be one of none, [gzip](https://en.wikipedia.org/wiki/Gzip), or [zstd](https://en.wikipedia.org/wiki/Zstd), For file size above 20MB compression is skipped even if it&#039;s enabled[br]
-## - [param encryption] [bool]: Is encryption enabled? For file size above 20MB encryption is skipped even if it&#039;s enabled[br]
-## - [param antivirus] [bool]: Is virus scanning enabled? For file size above 20MB AntiVirus scanning is skipped even if it&#039;s enabled[br]
-## - [param transformations] [bool]: Are image transformations enabled?[br]
-##[br]
-## Returns:[br]
-## - [AppwriteBucket] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func update_bucket(bucket_id: String, xname: String, permissions: Variant = null, file_security: Variant = null, enabled: Variant = null, maximum_file_size: Variant = null, allowed_file_extensions: Variant = null, compression: Variant = null, encryption: Variant = null, antivirus: Variant = null, transformations: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if permissions != null and not permissions is Array:
-        return AppwriteException.new("Invalid type for parameter 'permissions'. Expected Array.", 0, "argument_error", "")
-    if file_security != null and not file_security is bool:
-        return AppwriteException.new("Invalid type for parameter 'file_security'. Expected bool.", 0, "argument_error", "")
-    if enabled != null and not enabled is bool:
-        return AppwriteException.new("Invalid type for parameter 'enabled'. Expected bool.", 0, "argument_error", "")
-    if maximum_file_size != null and not maximum_file_size is int:
-        return AppwriteException.new("Invalid type for parameter 'maximum_file_size'. Expected int.", 0, "argument_error", "")
-    if allowed_file_extensions != null and not allowed_file_extensions is Array:
-        return AppwriteException.new("Invalid type for parameter 'allowed_file_extensions'. Expected Array.", 0, "argument_error", "")
-    if compression != null and not compression is String:
-        return AppwriteException.new("Invalid type for parameter 'compression'. Expected String.", 0, "argument_error", "")
-    if encryption != null and not encryption is bool:
-        return AppwriteException.new("Invalid type for parameter 'encryption'. Expected bool.", 0, "argument_error", "")
-    if antivirus != null and not antivirus is bool:
-        return AppwriteException.new("Invalid type for parameter 'antivirus'. Expected bool.", 0, "argument_error", "")
-    if transformations != null and not transformations is bool:
-        return AppwriteException.new("Invalid type for parameter 'transformations'. Expected bool.", 0, "argument_error", "")
-
-    var _path := '/storage/buckets/{bucketId}'
-    _path = _path.replace('{bucketId}', str(bucket_id))
-
-    var _params := {}
-    _params['name'] = xname
-    if permissions != null:
-        _params['permissions'] = permissions
-    if file_security != null:
-        _params['fileSecurity'] = file_security
-    if enabled != null:
-        _params['enabled'] = enabled
-    if maximum_file_size != null:
-        _params['maximumFileSize'] = maximum_file_size
-    if allowed_file_extensions != null:
-        _params['allowedFileExtensions'] = allowed_file_extensions
-    if compression != null:
-        _params['compression'] = compression
-    if encryption != null:
-        _params['encryption'] = encryption
-    if antivirus != null:
-        _params['antivirus'] = antivirus
-    if transformations != null:
-        _params['transformations'] = transformations
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = AppwriteBucket
-
-    return await _call('put', _path, _headers, _params, model_script)
-
-
-## Delete a storage bucket by its unique ID.[br]
-##[br]
-## Parameters:[br]
-## - [param bucket_id] [String]: Bucket unique ID.[br]
-##[br]
-## Returns:[br]
-## - [Variant] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func delete_bucket(bucket_id: String) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-
-    var _path := '/storage/buckets/{bucketId}'
-    _path = _path.replace('{bucketId}', str(bucket_id))
-
-    var _params := {}
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = null
-
-    return await _call('delete', _path, _headers, _params, model_script)
-
-
 ## Get a list of all the user files. You can use the query params to filter your results.[br]
 ##[br]
 ## Parameters:[br]
@@ -265,7 +25,7 @@ func list_files(bucket_id: String, queries: Variant = null, search: Variant = nu
         return AppwriteException.new("Invalid type for parameter 'total'. Expected bool.", 0, "argument_error", "")
 
     var _path := '/storage/buckets/{bucketId}/files'
-    _path = _path.replace('{bucketId}', str(bucket_id))
+    _path = _path.replace('{bucketId}', bucket_id.uri_encode())
 
     var _params := {}
     if queries != null:
@@ -276,9 +36,11 @@ func list_files(bucket_id: String, queries: Variant = null, search: Variant = nu
         _params['total'] = total
 
     var _headers := {
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteFileList
+
 
     return await _call('get', _path, _headers, _params, model_script)
 
@@ -309,7 +71,7 @@ func create_file(bucket_id: String, file_id: String, file: AppwriteInputFile, pe
         return AppwriteException.new("Invalid type for parameter 'permissions'. Expected Array.", 0, "argument_error", "")
 
     var _path := '/storage/buckets/{bucketId}/files'
-    _path = _path.replace('{bucketId}', str(bucket_id))
+    _path = _path.replace('{bucketId}', bucket_id.uri_encode())
 
     var _params := {}
     _params['fileId'] = file_id
@@ -319,9 +81,11 @@ func create_file(bucket_id: String, file_id: String, file: AppwriteInputFile, pe
 
     var _headers := {
         'content-type': 'multipart/form-data',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteFile
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -341,15 +105,17 @@ func get_file(bucket_id: String, file_id: String) -> Variant :
     # Runtime type checking, GDScript typed vars don't support null or optional
 
     var _path := '/storage/buckets/{bucketId}/files/{fileId}'
-    _path = _path.replace('{bucketId}', str(bucket_id))
-    _path = _path.replace('{fileId}', str(file_id))
+    _path = _path.replace('{bucketId}', bucket_id.uri_encode())
+    _path = _path.replace('{fileId}', file_id.uri_encode())
 
     var _params := {}
 
     var _headers := {
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteFile
+
 
     return await _call('get', _path, _headers, _params, model_script)
 
@@ -375,8 +141,8 @@ func update_file(bucket_id: String, file_id: String, xname: Variant = null, perm
         return AppwriteException.new("Invalid type for parameter 'permissions'. Expected Array.", 0, "argument_error", "")
 
     var _path := '/storage/buckets/{bucketId}/files/{fileId}'
-    _path = _path.replace('{bucketId}', str(bucket_id))
-    _path = _path.replace('{fileId}', str(file_id))
+    _path = _path.replace('{bucketId}', bucket_id.uri_encode())
+    _path = _path.replace('{fileId}', file_id.uri_encode())
 
     var _params := {}
     if xname != null:
@@ -386,9 +152,11 @@ func update_file(bucket_id: String, file_id: String, xname: Variant = null, perm
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteFile
+
 
     return await _call('put', _path, _headers, _params, model_script)
 
@@ -408,8 +176,8 @@ func delete_file(bucket_id: String, file_id: String) -> Variant :
     # Runtime type checking, GDScript typed vars don't support null or optional
 
     var _path := '/storage/buckets/{bucketId}/files/{fileId}'
-    _path = _path.replace('{bucketId}', str(bucket_id))
-    _path = _path.replace('{fileId}', str(file_id))
+    _path = _path.replace('{bucketId}', bucket_id.uri_encode())
+    _path = _path.replace('{fileId}', file_id.uri_encode())
 
     var _params := {}
 
@@ -418,6 +186,7 @@ func delete_file(bucket_id: String, file_id: String) -> Variant :
     }
 
     var model_script = null
+
 
     return await _call('delete', _path, _headers, _params, model_script)
 
@@ -440,17 +209,21 @@ func get_file_download(bucket_id: String, file_id: String, token: Variant = null
         return AppwriteException.new("Invalid type for parameter 'token'. Expected String.", 0, "argument_error", "")
 
     var _path := '/storage/buckets/{bucketId}/files/{fileId}/download'
-    _path = _path.replace('{bucketId}', str(bucket_id))
-    _path = _path.replace('{fileId}', str(file_id))
+    _path = _path.replace('{bucketId}', bucket_id.uri_encode())
+    _path = _path.replace('{fileId}', file_id.uri_encode())
 
     var _params := {}
     if token != null:
         _params['token'] = token
 
     var _headers := {
+        'accept': '*/*',
     }
 
     var model_script = null
+
+    _params['project'] = client.get_headers()['x-appwrite-project']
+    _params['impersonateuserid'] = client.get_headers()['x-appwrite-impersonate-user-id']
 
     return await _call('get', _path, _headers, _params, model_script)
 
@@ -506,8 +279,8 @@ func get_file_preview(bucket_id: String, file_id: String, width: Variant = null,
         return AppwriteException.new("Invalid type for parameter 'token'. Expected String.", 0, "argument_error", "")
 
     var _path := '/storage/buckets/{bucketId}/files/{fileId}/preview'
-    _path = _path.replace('{bucketId}', str(bucket_id))
-    _path = _path.replace('{fileId}', str(file_id))
+    _path = _path.replace('{bucketId}', bucket_id.uri_encode())
+    _path = _path.replace('{fileId}', file_id.uri_encode())
 
     var _params := {}
     if width != null:
@@ -536,9 +309,13 @@ func get_file_preview(bucket_id: String, file_id: String, width: Variant = null,
         _params['token'] = token
 
     var _headers := {
+        'accept': 'image/*',
     }
 
     var model_script = null
+
+    _params['project'] = client.get_headers()['x-appwrite-project']
+    _params['impersonateuserid'] = client.get_headers()['x-appwrite-impersonate-user-id']
 
     return await _call('get', _path, _headers, _params, model_script)
 
@@ -561,79 +338,21 @@ func get_file_view(bucket_id: String, file_id: String, token: Variant = null) ->
         return AppwriteException.new("Invalid type for parameter 'token'. Expected String.", 0, "argument_error", "")
 
     var _path := '/storage/buckets/{bucketId}/files/{fileId}/view'
-    _path = _path.replace('{bucketId}', str(bucket_id))
-    _path = _path.replace('{fileId}', str(file_id))
+    _path = _path.replace('{bucketId}', bucket_id.uri_encode())
+    _path = _path.replace('{fileId}', file_id.uri_encode())
 
     var _params := {}
     if token != null:
         _params['token'] = token
 
     var _headers := {
+        'accept': '*/*',
     }
 
     var model_script = null
 
-    return await _call('get', _path, _headers, _params, model_script)
-
-
-## Get usage metrics and statistics for all buckets in the project. You can view the total number of buckets, files, storage usage. The response includes both current totals and historical data over time. Use the optional range parameter to specify the time window for historical data: 24h (last 24 hours), 30d (last 30 days), or 90d (last 90 days). If not specified, range defaults to 30 days.[br]
-##[br]
-##[br]
-## Parameters:[br]
-## - [param xrange] [String]: Date range.[br]
-##[br]
-## Returns:[br]
-## - [AppwriteUsageStorage] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func get_usage(xrange: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if xrange != null and not xrange is String:
-        return AppwriteException.new("Invalid type for parameter 'xrange'. Expected String.", 0, "argument_error", "")
-
-    var _path := '/storage/usage'
-
-    var _params := {}
-    if xrange != null:
-        _params['range'] = xrange
-
-    var _headers := {
-    }
-
-    var model_script = AppwriteUsageStorage
-
-    return await _call('get', _path, _headers, _params, model_script)
-
-
-## Get usage metrics and statistics a specific bucket in the project. You can view the total number of files, storage usage. The response includes both current totals and historical data over time. Use the optional range parameter to specify the time window for historical data: 24h (last 24 hours), 30d (last 30 days), or 90d (last 90 days). If not specified, range defaults to 30 days.[br]
-##[br]
-##[br]
-## Parameters:[br]
-## - [param bucket_id] [String]: Bucket ID.[br]
-## - [param xrange] [String]: Date range.[br]
-##[br]
-## Returns:[br]
-## - [AppwriteUsageBuckets] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func get_bucket_usage(bucket_id: String, xrange: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if xrange != null and not xrange is String:
-        return AppwriteException.new("Invalid type for parameter 'xrange'. Expected String.", 0, "argument_error", "")
-
-    var _path := '/storage/{bucketId}/usage'
-    _path = _path.replace('{bucketId}', str(bucket_id))
-
-    var _params := {}
-    if xrange != null:
-        _params['range'] = xrange
-
-    var _headers := {
-    }
-
-    var model_script = AppwriteUsageBuckets
+    _params['project'] = client.get_headers()['x-appwrite-project']
+    _params['impersonateuserid'] = client.get_headers()['x-appwrite-impersonate-user-id']
 
     return await _call('get', _path, _headers, _params, model_script)
 

@@ -17,9 +17,11 @@ func xget() -> Variant :
     var _params := {}
 
     var _headers := {
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteUser
+
 
     return await _call('get', _path, _headers, _params, model_script)
 
@@ -53,236 +55,13 @@ func create(user_id: String, email: String, password: String, xname: Variant = n
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteUser
 
-    return await _call('post', _path, _headers, _params, model_script)
-
-
-## Delete the currently logged in user.[br]
-##[br]
-## Returns:[br]
-## - [Variant] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func delete() -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-
-    var _path := '/account'
-
-    var _params := {}
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = null
-
-    return await _call('delete', _path, _headers, _params, model_script)
-
-
-## List all billing addresses for a user.[br]
-##[br]
-## Parameters:[br]
-## - [param queries] [Array]: Array of query strings generated using the Query class provided by the SDK. [Learn more about queries](https://appwrite.io/docs/databases#querying-documents). Maximum of 100 queries are allowed, each 4096 characters long. You may filter on the following attributes: userId, expired, failed[br]
-##[br]
-## Returns:[br]
-## - [AppwriteBillingAddressList] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func list_billing_addresses(queries: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if queries != null and not queries is Array:
-        return AppwriteException.new("Invalid type for parameter 'queries'. Expected Array.", 0, "argument_error", "")
-
-    var _path := '/account/billing-addresses'
-
-    var _params := {}
-    if queries != null:
-        _params['queries'] = queries
-
-    var _headers := {
-    }
-
-    var model_script = AppwriteBillingAddressList
-
-    return await _call('get', _path, _headers, _params, model_script)
-
-
-## Add a new billing address to a user&#039;s account.[br]
-##[br]
-## Parameters:[br]
-## - [param country] [String]: Country[br]
-## - [param city] [String]: City[br]
-## - [param street_address] [String]: Street address[br]
-## - [param address_line2] [String]: Address line 2[br]
-## - [param state] [String]: State or province[br]
-## - [param postal_code] [String]: Postal code[br]
-##[br]
-## Returns:[br]
-## - [AppwriteBillingAddress] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func create_billing_address(country: String, city: String, street_address: String, address_line2: Variant = null, state: Variant = null, postal_code: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if address_line2 != null and not address_line2 is String:
-        return AppwriteException.new("Invalid type for parameter 'address_line2'. Expected String.", 0, "argument_error", "")
-    if state != null and not state is String:
-        return AppwriteException.new("Invalid type for parameter 'state'. Expected String.", 0, "argument_error", "")
-    if postal_code != null and not postal_code is String:
-        return AppwriteException.new("Invalid type for parameter 'postal_code'. Expected String.", 0, "argument_error", "")
-
-    var _path := '/account/billing-addresses'
-
-    var _params := {}
-    _params['country'] = country
-    _params['city'] = city
-    _params['streetAddress'] = street_address
-    if address_line2 != null:
-        _params['addressLine2'] = address_line2
-    if state != null:
-        _params['state'] = state
-    if postal_code != null:
-        _params['postalCode'] = postal_code
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = AppwriteBillingAddress
 
     return await _call('post', _path, _headers, _params, model_script)
-
-
-## Get a specific billing address for a user using it&#039;s ID.[br]
-##[br]
-## Parameters:[br]
-## - [param billing_address_id] [String]: Unique ID of billing address[br]
-##[br]
-## Returns:[br]
-## - [AppwriteBillingAddress] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func get_billing_address(billing_address_id: String) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-
-    var _path := '/account/billing-addresses/{billingAddressId}'
-    _path = _path.replace('{billingAddressId}', str(billing_address_id))
-
-    var _params := {}
-
-    var _headers := {
-    }
-
-    var model_script = AppwriteBillingAddress
-
-    return await _call('get', _path, _headers, _params, model_script)
-
-
-## Update a specific billing address using it&#039;s ID.[br]
-##[br]
-## Parameters:[br]
-## - [param billing_address_id] [String]: Unique ID of billing address[br]
-## - [param country] [String]: Country[br]
-## - [param city] [String]: City[br]
-## - [param street_address] [String]: Street address[br]
-## - [param address_line2] [String]: Address line 2[br]
-## - [param state] [String]: State or province[br]
-## - [param postal_code] [String]: Postal code[br]
-##[br]
-## Returns:[br]
-## - [AppwriteBillingAddress] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func update_billing_address(billing_address_id: String, country: String, city: String, street_address: String, address_line2: Variant = null, state: Variant = null, postal_code: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if address_line2 != null and not address_line2 is String:
-        return AppwriteException.new("Invalid type for parameter 'address_line2'. Expected String.", 0, "argument_error", "")
-    if state != null and not state is String:
-        return AppwriteException.new("Invalid type for parameter 'state'. Expected String.", 0, "argument_error", "")
-    if postal_code != null and not postal_code is String:
-        return AppwriteException.new("Invalid type for parameter 'postal_code'. Expected String.", 0, "argument_error", "")
-
-    var _path := '/account/billing-addresses/{billingAddressId}'
-    _path = _path.replace('{billingAddressId}', str(billing_address_id))
-
-    var _params := {}
-    _params['country'] = country
-    _params['city'] = city
-    _params['streetAddress'] = street_address
-    if address_line2 != null:
-        _params['addressLine2'] = address_line2
-    if state != null:
-        _params['state'] = state
-    if postal_code != null:
-        _params['postalCode'] = postal_code
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = AppwriteBillingAddress
-
-    return await _call('put', _path, _headers, _params, model_script)
-
-
-## Delete a specific billing address using it&#039;s ID.[br]
-##[br]
-## Parameters:[br]
-## - [param billing_address_id] [String]: Billing address unique ID[br]
-##[br]
-## Returns:[br]
-## - [Variant] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func delete_billing_address(billing_address_id: String) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-
-    var _path := '/account/billing-addresses/{billingAddressId}'
-    _path = _path.replace('{billingAddressId}', str(billing_address_id))
-
-    var _params := {}
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = null
-
-    return await _call('delete', _path, _headers, _params, model_script)
-
-
-## Get coupon details for an account.[br]
-##[br]
-## Parameters:[br]
-## - [param coupon_id] [String]: ID of the coupon[br]
-##[br]
-## Returns:[br]
-## - [AppwriteCoupon] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func get_coupon(coupon_id: String) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-
-    var _path := '/account/coupons/{couponId}'
-    _path = _path.replace('{couponId}', str(coupon_id))
-
-    var _params := {}
-
-    var _headers := {
-    }
-
-    var model_script = AppwriteCoupon
-
-    return await _call('get', _path, _headers, _params, model_script)
 
 
 ## Update currently logged in user account email address. After changing user address, the user confirmation status will get reset. A new confirmation email is not sent automatically however you can use the send confirmation email endpoint again to send the confirmation email. For security measures, user password is required to complete this request.[br]
@@ -309,9 +88,11 @@ func update_email(email: String, password: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteUser
+
 
     return await _call('patch', _path, _headers, _params, model_script)
 
@@ -343,9 +124,11 @@ func list_identities(queries: Variant = null, total: Variant = null) -> Variant 
         _params['total'] = total
 
     var _headers := {
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteIdentityList
+
 
     return await _call('get', _path, _headers, _params, model_script)
 
@@ -364,7 +147,7 @@ func delete_identity(identity_id: String) -> Variant :
     # Runtime type checking, GDScript typed vars don't support null or optional
 
     var _path := '/account/identities/{identityId}'
-    _path = _path.replace('{identityId}', str(identity_id))
+    _path = _path.replace('{identityId}', identity_id.uri_encode())
 
     var _params := {}
 
@@ -374,36 +157,8 @@ func delete_identity(identity_id: String) -> Variant :
 
     var model_script = null
 
+
     return await _call('delete', _path, _headers, _params, model_script)
-
-
-## List all invoices tied to an account.[br]
-##[br]
-## Parameters:[br]
-## - [param queries] [Array]: Array of query strings generated using the Query class provided by the SDK. [Learn more about queries](https://appwrite.io/docs/databases#querying-documents). Maximum of 100 queries are allowed, each 4096 characters long. You may filter on the following attributes: teamId, aggregationId, type, amount, currency, from, to, dueAt, attempts, status, grossAmount[br]
-##[br]
-## Returns:[br]
-## - [AppwriteInvoiceList] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func list_invoices(queries: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if queries != null and not queries is Array:
-        return AppwriteException.new("Invalid type for parameter 'queries'. Expected Array.", 0, "argument_error", "")
-
-    var _path := '/account/invoices'
-
-    var _params := {}
-    if queries != null:
-        _params['queries'] = queries
-
-    var _headers := {
-    }
-
-    var model_script = AppwriteInvoiceList
-
-    return await _call('get', _path, _headers, _params, model_script)
 
 
 ## Use this endpoint to create a JSON Web Token. You can use the resulting JWT to authenticate on behalf of the current user when working with the Appwrite server-side API and SDKs. The JWT secret is valid for 15 minutes from its creation and will be invalid if the user will logout in that time frame.[br]
@@ -429,163 +184,13 @@ func create_jwt(duration: Variant = null) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteJwt
 
-    return await _call('post', _path, _headers, _params, model_script)
-
-
-## Get a list of all API keys from the current account.[br]
-##[br]
-## Parameters:[br]
-## - [param total] [bool]: When set to false, the total count returned will be 0 and will not be calculated.[br]
-##[br]
-## Returns:[br]
-## - [AppwriteKeyList] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func list_keys(total: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if total != null and not total is bool:
-        return AppwriteException.new("Invalid type for parameter 'total'. Expected bool.", 0, "argument_error", "")
-
-    var _path := '/account/keys'
-
-    var _params := {}
-    if total != null:
-        _params['total'] = total
-
-    var _headers := {
-    }
-
-    var model_script = AppwriteKeyList
-
-    return await _call('get', _path, _headers, _params, model_script)
-
-
-## Create a new account API key.[br]
-##[br]
-## Parameters:[br]
-## - [param xname] [String]: Key name. Max length: 128 chars.[br]
-## - [param scopes] [Array[String]]: Key scopes list. Maximum of 100 scopes are allowed.[br]
-## - [param expire] [String]: Expiration time in [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html) format. Use null for unlimited expiration.[br]
-##[br]
-## Returns:[br]
-## - [AppwriteKey] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func create_key(xname: String, scopes: Array[String], expire: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if expire != null and not expire is String:
-        return AppwriteException.new("Invalid type for parameter 'expire'. Expected String.", 0, "argument_error", "")
-
-    var _path := '/account/keys'
-
-    var _params := {}
-    _params['name'] = xname
-    _params['scopes'] = scopes
-    if expire != null:
-        _params['expire'] = expire
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = AppwriteKey
 
     return await _call('post', _path, _headers, _params, model_script)
-
-
-## Get a key by its unique ID. This endpoint returns details about a specific API key in your account including it&#039;s scopes.[br]
-##[br]
-## Parameters:[br]
-## - [param key_id] [String]: Key unique ID.[br]
-##[br]
-## Returns:[br]
-## - [AppwriteKey] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func get_key(key_id: String) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-
-    var _path := '/account/keys/{keyId}'
-    _path = _path.replace('{keyId}', str(key_id))
-
-    var _params := {}
-
-    var _headers := {
-    }
-
-    var model_script = AppwriteKey
-
-    return await _call('get', _path, _headers, _params, model_script)
-
-
-## Update a key by its unique ID. Use this endpoint to update the name, scopes, or expiration time of an API key.[br]
-##[br]
-## Parameters:[br]
-## - [param key_id] [String]: Key unique ID.[br]
-## - [param xname] [String]: Key name. Max length: 128 chars.[br]
-## - [param scopes] [Array[String]]: Key scopes list. Maximum of 100 scopes are allowed.[br]
-## - [param expire] [String]: Expiration time in [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html) format. Use null for unlimited expiration.[br]
-##[br]
-## Returns:[br]
-## - [AppwriteKey] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func update_key(key_id: String, xname: String, scopes: Array[String], expire: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if expire != null and not expire is String:
-        return AppwriteException.new("Invalid type for parameter 'expire'. Expected String.", 0, "argument_error", "")
-
-    var _path := '/account/keys/{keyId}'
-    _path = _path.replace('{keyId}', str(key_id))
-
-    var _params := {}
-    _params['name'] = xname
-    _params['scopes'] = scopes
-    if expire != null:
-        _params['expire'] = expire
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = AppwriteKey
-
-    return await _call('put', _path, _headers, _params, model_script)
-
-
-## Delete a key by its unique ID. Once deleted, the key can no longer be used to authenticate API calls.[br]
-##[br]
-## Parameters:[br]
-## - [param key_id] [String]: Key unique ID.[br]
-##[br]
-## Returns:[br]
-## - [Variant] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func delete_key(key_id: String) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-
-    var _path := '/account/keys/{keyId}'
-    _path = _path.replace('{keyId}', str(key_id))
-
-    var _params := {}
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = null
-
-    return await _call('delete', _path, _headers, _params, model_script)
 
 
 ## Get the list of latest security activity logs for the currently logged in user. Each log returns user IP address, location and date and time of log.[br]
@@ -615,9 +220,11 @@ func list_logs(queries: Variant = null, total: Variant = null) -> Variant :
         _params['total'] = total
 
     var _headers := {
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteLogList
+
 
     return await _call('get', _path, _headers, _params, model_script)
 
@@ -642,9 +249,11 @@ func update_mfa(mfa: bool) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteUser
+
 
     return await _call('patch', _path, _headers, _params, model_script)
 
@@ -663,15 +272,17 @@ func create_mfa_authenticator(xtype: String) -> Variant :
     # Runtime type checking, GDScript typed vars don't support null or optional
 
     var _path := '/account/mfa/authenticators/{type}'
-    _path = _path.replace('{type}', str(xtype))
+    _path = _path.replace('{type}', xtype.uri_encode())
 
     var _params := {}
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteMfaType
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -691,16 +302,18 @@ func update_mfa_authenticator(xtype: String, otp: String) -> Variant :
     # Runtime type checking, GDScript typed vars don't support null or optional
 
     var _path := '/account/mfa/authenticators/{type}'
-    _path = _path.replace('{type}', str(xtype))
+    _path = _path.replace('{type}', xtype.uri_encode())
 
     var _params := {}
     _params['otp'] = otp
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteUser
+
 
     return await _call('put', _path, _headers, _params, model_script)
 
@@ -719,7 +332,7 @@ func delete_mfa_authenticator(xtype: String) -> Variant :
     # Runtime type checking, GDScript typed vars don't support null or optional
 
     var _path := '/account/mfa/authenticators/{type}'
-    _path = _path.replace('{type}', str(xtype))
+    _path = _path.replace('{type}', xtype.uri_encode())
 
     var _params := {}
 
@@ -728,6 +341,7 @@ func delete_mfa_authenticator(xtype: String) -> Variant :
     }
 
     var model_script = null
+
 
     return await _call('delete', _path, _headers, _params, model_script)
 
@@ -752,9 +366,11 @@ func create_mfa_challenge(factor: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteMfaChallenge
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -781,9 +397,11 @@ func update_mfa_challenge(challenge_id: String, otp: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteSession
+
 
     return await _call('put', _path, _headers, _params, model_script)
 
@@ -803,9 +421,11 @@ func list_mfa_factors() -> Variant :
     var _params := {}
 
     var _headers := {
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteMfaFactors
+
 
     return await _call('get', _path, _headers, _params, model_script)
 
@@ -825,9 +445,11 @@ func get_mfa_recovery_codes() -> Variant :
     var _params := {}
 
     var _headers := {
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteMfaRecoveryCodes
+
 
     return await _call('get', _path, _headers, _params, model_script)
 
@@ -848,9 +470,11 @@ func create_mfa_recovery_codes() -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteMfaRecoveryCodes
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -871,9 +495,11 @@ func update_mfa_recovery_codes() -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteMfaRecoveryCodes
+
 
     return await _call('patch', _path, _headers, _params, model_script)
 
@@ -898,9 +524,11 @@ func update_name(xname: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteUser
+
 
     return await _call('patch', _path, _headers, _params, model_script)
 
@@ -909,7 +537,7 @@ func update_name(xname: String) -> Variant :
 ##[br]
 ## Parameters:[br]
 ## - [param password] [String]: New user password. Must be at least 8 chars.[br]
-## - [param old_password] [String]: Current user password. Must be at least 8 chars.[br]
+## - [param old_password] [String]: Current user password. Max length: 256 chars.[br]
 ##[br]
 ## Returns:[br]
 ## - [AppwriteUser] on success.[br]
@@ -930,213 +558,11 @@ func update_password(password: String, old_password: Variant = null) -> Variant 
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteUser
 
-    return await _call('patch', _path, _headers, _params, model_script)
-
-
-## List payment methods for this account.[br]
-##[br]
-## Parameters:[br]
-## - [param queries] [Array]: Array of query strings generated using the Query class provided by the SDK. [Learn more about queries](https://appwrite.io/docs/databases#querying-documents). Maximum of 100 queries are allowed, each 4096 characters long. You may filter on the following attributes: userId, expired, failed[br]
-##[br]
-## Returns:[br]
-## - [AppwritePaymentMethodList] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func list_payment_methods(queries: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if queries != null and not queries is Array:
-        return AppwriteException.new("Invalid type for parameter 'queries'. Expected Array.", 0, "argument_error", "")
-
-    var _path := '/account/payment-methods'
-
-    var _params := {}
-    if queries != null:
-        _params['queries'] = queries
-
-    var _headers := {
-    }
-
-    var model_script = AppwritePaymentMethodList
-
-    return await _call('get', _path, _headers, _params, model_script)
-
-
-## Create a new payment method for the current user account.[br]
-##[br]
-## Returns:[br]
-## - [AppwritePaymentMethod] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func create_payment_method() -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-
-    var _path := '/account/payment-methods'
-
-    var _params := {}
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = AppwritePaymentMethod
-
-    return await _call('post', _path, _headers, _params, model_script)
-
-
-## Get a specific payment method for the user.[br]
-##[br]
-## Parameters:[br]
-## - [param payment_method_id] [String]: Unique ID of payment method[br]
-##[br]
-## Returns:[br]
-## - [AppwritePaymentMethod] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func get_payment_method(payment_method_id: String) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-
-    var _path := '/account/payment-methods/{paymentMethodId}'
-    _path = _path.replace('{paymentMethodId}', str(payment_method_id))
-
-    var _params := {}
-
-    var _headers := {
-    }
-
-    var model_script = AppwritePaymentMethod
-
-    return await _call('get', _path, _headers, _params, model_script)
-
-
-## Update a new payment method for the current user account.[br]
-##[br]
-## Parameters:[br]
-## - [param payment_method_id] [String]: Unique ID of payment method[br]
-## - [param expiry_month] [int]: Payment expiry month[br]
-## - [param expiry_year] [int]: Expiry year[br]
-## - [param state] [String]: State of the payment method country[br]
-##[br]
-## Returns:[br]
-## - [AppwritePaymentMethod] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func update_payment_method(payment_method_id: String, expiry_month: int, expiry_year: int, state: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if state != null and not state is String:
-        return AppwriteException.new("Invalid type for parameter 'state'. Expected String.", 0, "argument_error", "")
-
-    var _path := '/account/payment-methods/{paymentMethodId}'
-    _path = _path.replace('{paymentMethodId}', str(payment_method_id))
-
-    var _params := {}
-    _params['expiryMonth'] = expiry_month
-    _params['expiryYear'] = expiry_year
-    if state != null:
-        _params['state'] = state
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = AppwritePaymentMethod
-
-    return await _call('patch', _path, _headers, _params, model_script)
-
-
-## Delete a specific payment method from a user&#039;s account.[br]
-##[br]
-## Parameters:[br]
-## - [param payment_method_id] [String]: Unique ID of payment method[br]
-##[br]
-## Returns:[br]
-## - [Variant] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func delete_payment_method(payment_method_id: String) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-
-    var _path := '/account/payment-methods/{paymentMethodId}'
-    _path = _path.replace('{paymentMethodId}', str(payment_method_id))
-
-    var _params := {}
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = null
-
-    return await _call('delete', _path, _headers, _params, model_script)
-
-
-## Update payment method provider.[br]
-##[br]
-## Parameters:[br]
-## - [param payment_method_id] [String]: Unique ID of payment method[br]
-## - [param provider_method_id] [String]: Payment method ID from the payment provider[br]
-## - [param xname] [String]: Name in the payment method[br]
-## - [param state] [String]: State of the payment method country[br]
-##[br]
-## Returns:[br]
-## - [AppwritePaymentMethod] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func update_payment_method_provider(payment_method_id: String, provider_method_id: String, xname: String, state: Variant = null) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-    if state != null and not state is String:
-        return AppwriteException.new("Invalid type for parameter 'state'. Expected String.", 0, "argument_error", "")
-
-    var _path := '/account/payment-methods/{paymentMethodId}/provider'
-    _path = _path.replace('{paymentMethodId}', str(payment_method_id))
-
-    var _params := {}
-    _params['providerMethodId'] = provider_method_id
-    _params['name'] = xname
-    if state != null:
-        _params['state'] = state
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = AppwritePaymentMethod
-
-    return await _call('patch', _path, _headers, _params, model_script)
-
-
-## Update payment method mandate options.[br]
-##[br]
-## Parameters:[br]
-## - [param payment_method_id] [String]: Unique ID of payment method[br]
-##[br]
-## Returns:[br]
-## - [AppwritePaymentMethod] on success.[br]
-##[br]
-## Errors:[br]
-## - Returns error data as [member AppwriteException].
-func update_payment_method_mandate_options(payment_method_id: String) -> Variant :
-    # Runtime type checking, GDScript typed vars don't support null or optional
-
-    var _path := '/account/payment-methods/{paymentMethodId}/setup'
-    _path = _path.replace('{paymentMethodId}', str(payment_method_id))
-
-    var _params := {}
-
-    var _headers := {
-        'content-type': 'application/json',
-    }
-
-    var model_script = AppwritePaymentMethod
 
     return await _call('patch', _path, _headers, _params, model_script)
 
@@ -1163,9 +589,11 @@ func update_phone(phone: String, password: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteUser
+
 
     return await _call('patch', _path, _headers, _params, model_script)
 
@@ -1185,9 +613,11 @@ func get_prefs() -> Variant :
     var _params := {}
 
     var _headers := {
+        'accept': 'application/json',
     }
 
     var model_script = AppwritePreferences
+
 
     return await _call('get', _path, _headers, _params, model_script)
 
@@ -1212,9 +642,11 @@ func update_prefs(prefs: Dictionary) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteUser
+
 
     return await _call('patch', _path, _headers, _params, model_script)
 
@@ -1241,9 +673,11 @@ func create_recovery(email: String, url: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteToken
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -1274,9 +708,11 @@ func update_recovery(user_id: String, secret: String, password: String) -> Varia
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteToken
+
 
     return await _call('put', _path, _headers, _params, model_script)
 
@@ -1296,9 +732,11 @@ func list_sessions() -> Variant :
     var _params := {}
 
     var _headers := {
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteSessionList
+
 
     return await _call('get', _path, _headers, _params, model_script)
 
@@ -1323,6 +761,7 @@ func delete_sessions() -> Variant :
 
     var model_script = null
 
+
     return await _call('delete', _path, _headers, _params, model_script)
 
 
@@ -1342,9 +781,11 @@ func create_anonymous_session() -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteSession
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -1373,9 +814,11 @@ func create_email_password_session(email: String, password: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteSession
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -1404,9 +847,11 @@ func update_magic_url_session(user_id: String, secret: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteSession
+
 
     return await _call('put', _path, _headers, _params, model_script)
 
@@ -1439,7 +884,7 @@ func create_o_auth2_session(provider: String, success: Variant = null, failure: 
         return AppwriteException.new("Invalid type for parameter 'scopes'. Expected Array.", 0, "argument_error", "")
 
     var _path := '/account/sessions/oauth2/{provider}'
-    _path = _path.replace('{provider}', str(provider))
+    _path = _path.replace('{provider}', provider.uri_encode())
 
     var _params := {}
     if success != null:
@@ -1450,9 +895,12 @@ func create_o_auth2_session(provider: String, success: Variant = null, failure: 
         _params['scopes'] = scopes
 
     var _headers := {
+        'accept': 'text/html',
     }
 
     var model_script = null
+
+    _params['project'] = client.get_headers()['x-appwrite-project']
 
     return await _call_web('get', _path, _params)
 
@@ -1481,9 +929,11 @@ func update_phone_session(user_id: String, secret: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteSession
+
 
     return await _call('put', _path, _headers, _params, model_script)
 
@@ -1510,9 +960,11 @@ func create_session(user_id: String, secret: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteSession
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -1531,14 +983,16 @@ func get_session(session_id: String) -> Variant :
     # Runtime type checking, GDScript typed vars don't support null or optional
 
     var _path := '/account/sessions/{sessionId}'
-    _path = _path.replace('{sessionId}', str(session_id))
+    _path = _path.replace('{sessionId}', session_id.uri_encode())
 
     var _params := {}
 
     var _headers := {
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteSession
+
 
     return await _call('get', _path, _headers, _params, model_script)
 
@@ -1557,15 +1011,17 @@ func update_session(session_id: String) -> Variant :
     # Runtime type checking, GDScript typed vars don't support null or optional
 
     var _path := '/account/sessions/{sessionId}'
-    _path = _path.replace('{sessionId}', str(session_id))
+    _path = _path.replace('{sessionId}', session_id.uri_encode())
 
     var _params := {}
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteSession
+
 
     return await _call('patch', _path, _headers, _params, model_script)
 
@@ -1584,7 +1040,7 @@ func delete_session(session_id: String) -> Variant :
     # Runtime type checking, GDScript typed vars don't support null or optional
 
     var _path := '/account/sessions/{sessionId}'
-    _path = _path.replace('{sessionId}', str(session_id))
+    _path = _path.replace('{sessionId}', session_id.uri_encode())
 
     var _params := {}
 
@@ -1593,6 +1049,7 @@ func delete_session(session_id: String) -> Variant :
     }
 
     var model_script = null
+
 
     return await _call('delete', _path, _headers, _params, model_script)
 
@@ -1613,9 +1070,11 @@ func update_status() -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteUser
+
 
     return await _call('patch', _path, _headers, _params, model_script)
 
@@ -1647,9 +1106,11 @@ func create_push_target(target_id: String, identifier: String, provider_id: Vari
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteTarget
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -1669,16 +1130,18 @@ func update_push_target(target_id: String, identifier: String) -> Variant :
     # Runtime type checking, GDScript typed vars don't support null or optional
 
     var _path := '/account/targets/{targetId}/push'
-    _path = _path.replace('{targetId}', str(target_id))
+    _path = _path.replace('{targetId}', target_id.uri_encode())
 
     var _params := {}
     _params['identifier'] = identifier
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteTarget
+
 
     return await _call('put', _path, _headers, _params, model_script)
 
@@ -1697,7 +1160,7 @@ func delete_push_target(target_id: String) -> Variant :
     # Runtime type checking, GDScript typed vars don't support null or optional
 
     var _path := '/account/targets/{targetId}/push'
-    _path = _path.replace('{targetId}', str(target_id))
+    _path = _path.replace('{targetId}', target_id.uri_encode())
 
     var _params := {}
 
@@ -1706,6 +1169,7 @@ func delete_push_target(target_id: String) -> Variant :
     }
 
     var model_script = null
+
 
     return await _call('delete', _path, _headers, _params, model_script)
 
@@ -1740,9 +1204,11 @@ func create_email_token(user_id: String, email: String, phrase: Variant = null) 
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteToken
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -1782,9 +1248,11 @@ func create_magic_url_token(user_id: String, email: String, url: Variant = null,
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteToken
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -1816,7 +1284,7 @@ func create_o_auth2_token(provider: String, success: Variant = null, failure: Va
         return AppwriteException.new("Invalid type for parameter 'scopes'. Expected Array.", 0, "argument_error", "")
 
     var _path := '/account/tokens/oauth2/{provider}'
-    _path = _path.replace('{provider}', str(provider))
+    _path = _path.replace('{provider}', provider.uri_encode())
 
     var _params := {}
     if success != null:
@@ -1827,9 +1295,12 @@ func create_o_auth2_token(provider: String, success: Variant = null, failure: Va
         _params['scopes'] = scopes
 
     var _headers := {
+        'accept': 'text/html',
     }
 
     var model_script = null
+
+    _params['project'] = client.get_headers()['x-appwrite-project']
 
     return await _call_web('get', _path, _params)
 
@@ -1858,9 +1329,11 @@ func create_phone_token(user_id: String, phone: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteToken
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -1888,9 +1361,11 @@ func create_email_verification(url: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteToken
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -1920,9 +1395,11 @@ func create_verification(url: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteToken
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -1949,9 +1426,11 @@ func update_email_verification(user_id: String, secret: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteToken
+
 
     return await _call('put', _path, _headers, _params, model_script)
 
@@ -1980,9 +1459,11 @@ func update_verification(user_id: String, secret: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteToken
+
 
     return await _call('put', _path, _headers, _params, model_script)
 
@@ -2003,9 +1484,11 @@ func create_phone_verification() -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteToken
+
 
     return await _call('post', _path, _headers, _params, model_script)
 
@@ -2032,9 +1515,11 @@ func update_phone_verification(user_id: String, secret: String) -> Variant :
 
     var _headers := {
         'content-type': 'application/json',
+        'accept': 'application/json',
     }
 
     var model_script = AppwriteToken
+
 
     return await _call('put', _path, _headers, _params, model_script)
 
