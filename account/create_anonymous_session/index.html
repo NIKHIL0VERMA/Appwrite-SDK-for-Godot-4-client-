@@ -1,0 +1,1576 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+        <title>Create anonymous session - Appwrite SDK for Godot 4</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        
+        <link rel="canonical" href="https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_anonymous_session/">
+        <meta name="author" content="Nikhil Verma, nikhil2003verma@gmail.com">
+
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+            <link rel="stylesheet" href="../../assets/css/darcula-highlight.min.css">
+
+        <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="../../assets/css/dracula-ui.min.css">
+        <link rel="stylesheet" href="../../assets/css/mkdocs.min.css">
+
+        
+            <link  rel="icon" type="image/x-icon" href="../../assets/img/favicon.ico">
+        
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+                <script>hljs.initHighlightingOnLoad();</script>
+
+</head>
+
+<body class="drac-bg-black-secondary drac-text-grey-ternary drac-text drac-scrollbar-purple">
+
+    <main class="d-flex">
+
+        <!-- block sidebar -->
+            <nav id="sidebar" class="sidebar drac-bg-black">
+    <div class="custom-menu">
+        <button type="button" id="sidebarCollapse" class="btn btn-primary">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Menu</span>
+        </button>
+    </div>
+
+    <div class="p-4">
+        
+            <img class="logo" src="../../assets/img/icon.svg" height="150px">
+        
+
+        <div class="drac-text-center">
+            
+                <span class="drac-text drac-line-height drac-text-white">Appwrite SDK for Godot 4</span>
+            
+        </div>
+
+        <div class="drac-box flex-column">
+            <ul class="dot-ul">
+                <li><div class="dot-li drac-bg-cyan"></div></li>
+                <li><div class="dot-li drac-bg-green"></div></li>
+                <li><div class="dot-li drac-bg-orange"></div></li>
+                <li><div class="dot-li drac-bg-pink"></div></li>
+                <li><div class="dot-li drac-bg-purple"></div></li>
+                <li><div class="dot-li drac-bg-red"></div></li>
+                <li><div class="dot-li drac-bg-yellow"></div></li>
+            </ul>
+        </div>
+
+        <hr class="drac-divider" />
+
+        <!-- block menu -->
+        <ul class="mb-5 drac-list drac-list-none">
+            
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Introduction
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../../getting_started/"
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Getting Started
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../../configuration/"
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Configuration
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../../authentication/"
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Authentication
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class=" active 
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#account-collapse" aria-expanded="false">
+                    Account
+                </a>
+                <div class="collapse" id="account-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../create/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="./"
+            class=" active 
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create anonymous session
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_email_password_session/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create email password session
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_email_token/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create email token
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_email_verification/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create email verification
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_jwt/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create jwt
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_magic_url_token/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create magic url token
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_mfa_authenticator/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create mfa authenticator
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_mfa_challenge/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create mfa challenge
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_mfa_recovery_codes/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create mfa recovery codes
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_o_auth2_session/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create o auth2 session
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_o_auth2_token/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create o auth2 token
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_phone_token/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create phone token
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_phone_verification/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create phone verification
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_push_target/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create push target
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_recovery/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create recovery
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_session/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create session
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../create_verification/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create verification
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../delete_identity/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete identity
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../delete_mfa_authenticator/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete mfa authenticator
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../delete_push_target/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete push target
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../delete_session/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete session
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../delete_sessions/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete sessions
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../get/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../get_mfa_recovery_codes/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get mfa recovery codes
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../get_prefs/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get prefs
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../get_session/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get session
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../list_identities/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List identities
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../list_logs/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List logs
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../list_mfa_factors/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List mfa factors
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../list_sessions/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List sessions
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_email/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update email
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_email_verification/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update email verification
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_magic_url_session/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update magic url session
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_mfa/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update mfa
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_mfa_authenticator/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update mfa authenticator
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_mfa_challenge/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update mfa challenge
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_mfa_recovery_codes/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update mfa recovery codes
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_name/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update name
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_password/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update password
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_phone/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update phone
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_phone_session/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update phone session
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_phone_verification/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update phone verification
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_prefs/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update prefs
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_push_target/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update push target
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_recovery/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update recovery
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_session/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update session
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_status/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update status
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../update_verification/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update verification
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#apps-collapse" aria-expanded="false">
+                    Apps
+                </a>
+                <div class="collapse" id="apps-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../apps/create/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../apps/create_secret/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create secret
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../apps/delete/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../apps/delete_secret/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete secret
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../apps/delete_tokens/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete tokens
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../apps/get/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../apps/get_secret/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get secret
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../apps/list/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../apps/list_secrets/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List secrets
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../apps/update/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../apps/update_team/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update team
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#avatars-collapse" aria-expanded="false">
+                    Avatars
+                </a>
+                <div class="collapse" id="avatars-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../avatars/get_browser/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get browser
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../avatars/get_credit_card/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get credit card
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../avatars/get_favicon/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get favicon
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../avatars/get_flag/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get flag
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../avatars/get_image/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get image
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../avatars/get_initials/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get initials
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../avatars/get_qr/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get qr
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../avatars/get_screenshot/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get screenshot
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#databases-collapse" aria-expanded="false">
+                    Databases
+                </a>
+                <div class="collapse" id="databases-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/create_document/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create document
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/create_operations/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create operations
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/create_transaction/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create transaction
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/decrement_document_attribute/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Decrement document attribute
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/delete_document/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete document
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/delete_transaction/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete transaction
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/get_document/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get document
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/get_transaction/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get transaction
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/increment_document_attribute/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Increment document attribute
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/list_documents/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List documents
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/list_transactions/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List transactions
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/update_document/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update document
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/update_transaction/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update transaction
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../databases/upsert_document/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Upsert document
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#functions-collapse" aria-expanded="false">
+                    Functions
+                </a>
+                <div class="collapse" id="functions-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../functions/create_execution/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create execution
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../functions/get_execution/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get execution
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../functions/list_executions/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List executions
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#graphql-collapse" aria-expanded="false">
+                    Graphql
+                </a>
+                <div class="collapse" id="graphql-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../graphql/mutation/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Mutation
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../graphql/query/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Query
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#locale-collapse" aria-expanded="false">
+                    Locale
+                </a>
+                <div class="collapse" id="locale-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../locale/get/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../locale/list_codes/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List codes
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../locale/list_continents/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List continents
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../locale/list_countries/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List countries
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../locale/list_countries_eu/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List countries eu
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../locale/list_countries_phones/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List countries phones
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../locale/list_currencies/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List currencies
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../locale/list_languages/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List languages
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#messaging-collapse" aria-expanded="false">
+                    Messaging
+                </a>
+                <div class="collapse" id="messaging-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../messaging/create_subscriber/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create subscriber
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../messaging/delete_subscriber/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete subscriber
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#oauth2-collapse" aria-expanded="false">
+                    Oauth2
+                </a>
+                <div class="collapse" id="oauth2-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../oauth2/approve/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Approve
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../oauth2/authorize/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Authorize
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../oauth2/create_device_authorization/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create device authorization
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../oauth2/create_grant/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create grant
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../oauth2/create_token/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create token
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../oauth2/get_grant/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get grant
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../oauth2/logout/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Logout
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../oauth2/reject/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Reject
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../oauth2/revoke/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Revoke
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#presences-collapse" aria-expanded="false">
+                    Presences
+                </a>
+                <div class="collapse" id="presences-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../presences/delete/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../presences/get/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../presences/list/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../presences/update/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../presences/upsert/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Upsert
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#storage-collapse" aria-expanded="false">
+                    Storage
+                </a>
+                <div class="collapse" id="storage-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../storage/create_file/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create file
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../storage/delete_file/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete file
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../storage/get_file/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get file
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../storage/get_file_download/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get file download
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../storage/get_file_preview/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get file preview
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../storage/get_file_view/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get file view
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../storage/list_files/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List files
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../storage/update_file/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update file
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#tables-db-collapse" aria-expanded="false">
+                    Tables db
+                </a>
+                <div class="collapse" id="tables-db-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/create_operations/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create operations
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/create_row/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create row
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/create_transaction/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create transaction
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/decrement_row_column/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Decrement row column
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/delete_row/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete row
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/delete_transaction/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete transaction
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/get_row/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get row
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/get_transaction/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get transaction
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/increment_row_column/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Increment row column
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/list_rows/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List rows
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/list_transactions/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List transactions
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/update_row/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update row
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/update_transaction/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update transaction
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../tables_db/upsert_row/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Upsert row
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#teams-collapse" aria-expanded="false">
+                    Teams
+                </a>
+                <div class="collapse" id="teams-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../teams/create/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../teams/create_membership/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Create membership
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../teams/delete/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../teams/delete_membership/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Delete membership
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../teams/get/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../teams/get_membership/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get membership
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../teams/get_prefs/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Get prefs
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../teams/list/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../teams/list_memberships/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            List memberships
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../teams/update_membership/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update membership
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../teams/update_membership_status/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update membership status
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../teams/update_name/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update name
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../teams/update_prefs/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Update prefs
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+        <!-- endblock -->
+    </div>
+</nav>
+        <!-- endblock -->
+
+        <nav class="divider drac-bg-purple-cyan"></nav>
+
+        <div class="content">
+            <!-- block header -->
+                <header>
+    <nav class="navbar navbar-expand-xl drac-bg-purple">
+        <div class="container-fluid">
+            
+            <button class="navbar-toggler w-100 text-center" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsMenu"
+                aria-controls="navbarsMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse flex-column ml-auto" id="navbarsMenu">
+                <ul class="navbar-nav text-md-center">
+
+                    <!-- block preview -->
+                    <li class="nav-item">
+                            
+        <div class="container">
+            <div class="row row-preview">
+                <div class="col">
+                    <a href="../create/"
+                        class="btn-preview drac-btn drac-btn-outline drac-text-white drac-text-cyan-green--hover">
+                        <i class="fa fa-arrow-left"></i> Previous
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="../create_email_password_session/"
+                        class="btn-preview drac-btn drac-btn-outline drac-text-white drac-text-cyan-green--hover" style="padding-left: 3%;">
+                        Next <i class="fa fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+                    </li>
+                    <!--  endblock -->
+
+                    <!-- block search -->
+                    <li class="nav-item"><div role="search" class="search-box">
+	<form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+		<input type="text" name="q" class="drac-input drac-input-search drac-input-white drac-text-white drac-bg-black-secondary"
+		placeholder="Search docs" title="Type search term here" />
+	</form>
+</div>
+                    </li>
+                    <!--  endblock -->
+
+                    <!-- block source -->
+                    <li class="nav-item">
+                        
+                            
+                                <div class="md-source source-detail">
+    <div class="md-source-repo-icon">
+        <i class="fa fa-github-alt drac-text-white" aria-hidden="true"></i>
+    </div>
+
+    <div class="md-source-repo-url">
+        <a href="https://github.com/NIKHIL0VERMA/Godot-Appwrite-client-SDK"
+            class="md-source drac-anchor drac-text drac-text-white drac-text-cyan-green--hover">
+            Nikhil0Verma/godot-appwrite-client-sdk
+        </a>
+
+        <ul class="md-source-repo-text">
+            <li>
+                <i class="fa fa-tag drac-text-black" aria-hidden="true"></i>
+                <img alt="GitHub tag (latest by date)"
+                    src="https://img.shields.io/github/v/tag/Nikhil0Verma/godot-appwrite-client-sdk?color=white&label=%20&style=flat-square">
+            </li>
+
+            <li>
+                <i class="fa fa-star drac-text-black" aria-hidden="true"></i>
+                <img alt="GitHub Repo stars"
+                    src="https://img.shields.io/github/stars/Nikhil0Verma/godot-appwrite-client-sdk?color=white&label=%20&style=flat-square">
+            </li>
+
+            <li>
+                <i class="fa fa-code-fork drac-text-black" aria-hidden="true"></i>
+                <img alt="GitHub forks"
+                    src="https://img.shields.io/github/forks/Nikhil0Verma/godot-appwrite-client-sdk?color=white&label=%20&style=flat-square">
+            </li>
+        </ul>
+    </div>
+
+</div>
+                            
+                        
+                    </li>
+                    <!--  endblock -->
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+            <!-- endblock -->
+
+            <!-- block content -->
+                <section class="p-md-5 section-content">
+    <article>
+        <p><h2 id="createanonymoussession">createAnonymousSession<a class="headerlink" href="#createanonymoussession" title="Permanent link">&para;</a></h2>
+<p>Use this endpoint to allow a new user to register an anonymous account in your project. This route will also create a new session for the user. To allow the new user to convert an anonymous account to a normal account, you need to update its <a href="https://appwrite.io/docs/references/cloud/client-web/account#updateEmail">email and password</a> or create an <a href="https://appwrite.io/docs/references/cloud/client-web/account#CreateOAuth2Session">OAuth2 session</a>.</p>
+<hr />
+<h3 id="usage-example">Usage Example<a class="headerlink" href="#usage-example" title="Permanent link">&para;</a></h3>
+<pre><code class="language-gdscript">extends Node
+
+func _ready():
+    # You can skip setup if you have .env
+    Appwrite.set_endpoint('https://&lt;REGION&gt;.cloud.appwrite.io/v1') # Your API Endpoint
+    Appwrite.set_project('&lt;YOUR_PROJECT_ID&gt;') # Your project ID
+
+    var result = await Appwrite.account.create_anonymous_session(
+    )
+
+    if result is AppwriteException:
+        push_error(result.message)
+
+    if result is AppwriteSession:
+        print(result.to_dict())
+</code></pre>
+<hr /></p>
+    </article>
+</section>
+            <!-- endblock -->
+
+            <!-- block footer -->
+                <footer>
+    <div class="d-flex flex-sm-row justify-content-between py-2 border-top drac-text-black drac-bg-cyan-green">
+        <a href="https://github.com/Nikhil0Verma" target="_blank" style="padding-left: 1%;"
+            class="footer-text drac-anchor drac-text-black drac-text-purple--hover">
+            Copyright © 2026 Nikhil Verma
+        </a>
+    </div>
+</footer>
+            <!-- endblock -->
+        </div>
+
+    </main>
+
+        <script>var base_url = '../..';</script>
+        <script src="../../assets/js/jquery-3.3.1.slim.min.js"></script>
+        <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+        <script src="../../assets/js/mkdocs.js"></script>
+			<script src="../../search/main.js" defer></script>
+
+</body>
+
+</html>
