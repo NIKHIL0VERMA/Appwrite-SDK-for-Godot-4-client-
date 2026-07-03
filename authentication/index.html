@@ -8,7 +8,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
         
-        <link rel="canonical" href="https://nikhil0verma.github.io/godot-appwrite-client-sdk/authentication/">
+        <link rel="canonical" href="https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/authentication/">
         <meta name="author" content="Nikhil Verma, nikhil2003verma@gmail.com">
 
         <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
@@ -1485,26 +1485,26 @@
     <div class="md-source-repo-url">
         <a href="https://github.com/NIKHIL0VERMA/Godot-Appwrite-client-SDK"
             class="md-source drac-anchor drac-text drac-text-white drac-text-cyan-green--hover">
-            Nikhil0Verma/godot-appwrite-client-sdk
+            Nikhil0Verma/Godot-Appwrite-client-SDK
         </a>
 
         <ul class="md-source-repo-text">
             <li>
                 <i class="fa fa-tag drac-text-black" aria-hidden="true"></i>
                 <img alt="GitHub tag (latest by date)"
-                    src="https://img.shields.io/github/v/tag/Nikhil0Verma/godot-appwrite-client-sdk?color=white&label=%20&style=flat-square">
+                    src="https://img.shields.io/github/v/tag/Nikhil0Verma/Godot-Appwrite-client-SDK?color=white&label=%20&style=flat-square">
             </li>
 
             <li>
                 <i class="fa fa-star drac-text-black" aria-hidden="true"></i>
                 <img alt="GitHub Repo stars"
-                    src="https://img.shields.io/github/stars/Nikhil0Verma/godot-appwrite-client-sdk?color=white&label=%20&style=flat-square">
+                    src="https://img.shields.io/github/stars/Nikhil0Verma/Godot-Appwrite-client-SDK?color=white&label=%20&style=flat-square">
             </li>
 
             <li>
                 <i class="fa fa-code-fork drac-text-black" aria-hidden="true"></i>
                 <img alt="GitHub forks"
-                    src="https://img.shields.io/github/forks/Nikhil0Verma/godot-appwrite-client-sdk?color=white&label=%20&style=flat-square">
+                    src="https://img.shields.io/github/forks/Nikhil0Verma/Godot-Appwrite-client-SDK?color=white&label=%20&style=flat-square">
             </li>
         </ul>
     </div>
@@ -1535,9 +1535,7 @@ Failure URL: http://localhost:8888/failure
 <p>To provide a consistent authentication flow across the supported platforms, we are using a different approach to handle the OAuth2 authentication.</p>
 <p>The SDK starts a lightweight local TCP server on port <code>8888</code> during OAuth authentication. After the user signs in, Appwrite redirects the browser to URL, allowing SDK to receive the response from the Appwrite server.</p>
 <p>This approach requires no platform-specific URL scheme registration and works consistently across all platforms.</p>
-<blockquote>
-<p>[!NOTE] However, currently, you need to manually pass the URL to SDK. We are working to automate this process. In future you can expect it to be plug and play.</p>
-</blockquote>
+<p>However, currently, you need to manually pass the URLs to SDK. We are working to automate this process. In future you can expect it to be plug and play.</p>
 <h4 id="why-not-use-a-custom-url-scheme">Why not use a custom URL scheme?<a class="headerlink" href="#why-not-use-a-custom-url-scheme" title="Permanent link">&para;</a></h4>
 <p>Custom URL schemes must be registered differently on each operating system (Windows, macOS, linux, Android, iOS, etc). Using a local callback server provides a single cross-platform implementation, keeping the authentication flow identical regardless of the build target.</p></p>
     </article>
@@ -1562,6 +1560,7 @@ Failure URL: http://localhost:8888/failure
         <script src="../assets/js/jquery-3.3.1.slim.min.js"></script>
         <script src="../assets/js/bootstrap.bundle.min.js"></script>
         <script src="../assets/js/mkdocs.js"></script>
+			<script src="../assets/js/gdscript.min.js" defer></script>
 			<script src="../search/main.js" defer></script>
 
 </body>

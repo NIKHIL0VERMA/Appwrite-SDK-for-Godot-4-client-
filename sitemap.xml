@@ -1,603 +1,603 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/authentication/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/authentication/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/configuration/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/configuration/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/getting_started/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/getting_started/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_anonymous_session/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_anonymous_session/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_email_password_session/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_email_password_session/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_email_token/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_email_token/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_email_verification/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_email_verification/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_jwt/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_jwt/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_magic_url_token/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_magic_url_token/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_mfa_authenticator/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_mfa_authenticator/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_mfa_challenge/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_mfa_challenge/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_mfa_recovery_codes/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_mfa_recovery_codes/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_o_auth2_session/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_o_auth2_session/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_o_auth2_token/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_o_auth2_token/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_phone_token/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_phone_token/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_phone_verification/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_phone_verification/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_push_target/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_push_target/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_recovery/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_recovery/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_session/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_session/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/create_verification/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/create_verification/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/delete_identity/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/delete_identity/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/delete_mfa_authenticator/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/delete_mfa_authenticator/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/delete_push_target/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/delete_push_target/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/delete_session/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/delete_session/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/delete_sessions/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/delete_sessions/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/get/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/get/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/get_mfa_recovery_codes/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/get_mfa_recovery_codes/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/get_prefs/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/get_prefs/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/get_session/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/get_session/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/list_identities/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/list_identities/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/list_logs/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/list_logs/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/list_mfa_factors/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/list_mfa_factors/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/list_sessions/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/list_sessions/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_email/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_email/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_email_verification/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_email_verification/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_magic_url_session/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_magic_url_session/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_mfa/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_mfa/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_mfa_authenticator/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_mfa_authenticator/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_mfa_challenge/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_mfa_challenge/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_mfa_recovery_codes/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_mfa_recovery_codes/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_name/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_name/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_password/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_password/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_phone/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_phone/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_phone_session/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_phone_session/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_phone_verification/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_phone_verification/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_prefs/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_prefs/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_push_target/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_push_target/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_recovery/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_recovery/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_session/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_session/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_status/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_status/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/account/update_verification/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/account/update_verification/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/apps/create/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/apps/create/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/apps/create_secret/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/apps/create_secret/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/apps/delete/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/apps/delete/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/apps/delete_secret/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/apps/delete_secret/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/apps/delete_tokens/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/apps/delete_tokens/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/apps/get/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/apps/get/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/apps/get_secret/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/apps/get_secret/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/apps/list/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/apps/list/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/apps/list_secrets/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/apps/list_secrets/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/apps/update/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/apps/update/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/apps/update_team/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/apps/update_team/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/avatars/get_browser/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/avatars/get_browser/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/avatars/get_credit_card/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/avatars/get_credit_card/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/avatars/get_favicon/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/avatars/get_favicon/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/avatars/get_flag/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/avatars/get_flag/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/avatars/get_image/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/avatars/get_image/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/avatars/get_initials/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/avatars/get_initials/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/avatars/get_qr/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/avatars/get_qr/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/avatars/get_screenshot/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/avatars/get_screenshot/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/create_document/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/create_document/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/create_operations/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/create_operations/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/create_transaction/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/create_transaction/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/decrement_document_attribute/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/decrement_document_attribute/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/delete_document/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/delete_document/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/delete_transaction/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/delete_transaction/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/get_document/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/get_document/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/get_transaction/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/get_transaction/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/increment_document_attribute/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/increment_document_attribute/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/list_documents/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/list_documents/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/list_transactions/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/list_transactions/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/update_document/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/update_document/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/update_transaction/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/update_transaction/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/databases/upsert_document/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/databases/upsert_document/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/functions/create_execution/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/functions/create_execution/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/functions/get_execution/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/functions/get_execution/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/functions/list_executions/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/functions/list_executions/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/graphql/mutation/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/graphql/mutation/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/graphql/query/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/graphql/query/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/locale/get/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/locale/get/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/locale/list_codes/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/locale/list_codes/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/locale/list_continents/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/locale/list_continents/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/locale/list_countries/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/locale/list_countries/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/locale/list_countries_eu/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/locale/list_countries_eu/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/locale/list_countries_phones/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/locale/list_countries_phones/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/locale/list_currencies/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/locale/list_currencies/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/locale/list_languages/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/locale/list_languages/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/messaging/create_subscriber/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/messaging/create_subscriber/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/messaging/delete_subscriber/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/messaging/delete_subscriber/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/oauth2/approve/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/oauth2/approve/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/oauth2/authorize/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/oauth2/authorize/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/oauth2/create_device_authorization/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/oauth2/create_device_authorization/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/oauth2/create_grant/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/oauth2/create_grant/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/oauth2/create_token/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/oauth2/create_token/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/oauth2/get_grant/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/oauth2/get_grant/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/oauth2/logout/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/oauth2/logout/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/oauth2/reject/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/oauth2/reject/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/oauth2/revoke/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/oauth2/revoke/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/presences/delete/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/presences/delete/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/presences/get/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/presences/get/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/presences/list/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/presences/list/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/presences/update/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/presences/update/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/presences/upsert/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/presences/upsert/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/storage/create_file/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/storage/create_file/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/storage/delete_file/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/storage/delete_file/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/storage/get_file/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/storage/get_file/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/storage/get_file_download/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/storage/get_file_download/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/storage/get_file_preview/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/storage/get_file_preview/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/storage/get_file_view/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/storage/get_file_view/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/storage/list_files/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/storage/list_files/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/storage/update_file/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/storage/update_file/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/create_operations/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/create_operations/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/create_row/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/create_row/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/create_transaction/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/create_transaction/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/decrement_row_column/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/decrement_row_column/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/delete_row/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/delete_row/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/delete_transaction/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/delete_transaction/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/get_row/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/get_row/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/get_transaction/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/get_transaction/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/increment_row_column/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/increment_row_column/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/list_rows/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/list_rows/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/list_transactions/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/list_transactions/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/update_row/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/update_row/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/update_transaction/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/update_transaction/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/tables_db/upsert_row/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/tables_db/upsert_row/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/teams/create/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/teams/create/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/teams/create_membership/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/teams/create_membership/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/teams/delete/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/teams/delete/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/teams/delete_membership/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/teams/delete_membership/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/teams/get/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/teams/get/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/teams/get_membership/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/teams/get_membership/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/teams/get_prefs/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/teams/get_prefs/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/teams/list/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/teams/list/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/teams/list_memberships/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/teams/list_memberships/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/teams/update_membership/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/teams/update_membership/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/teams/update_membership_status/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/teams/update_membership_status/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/teams/update_name/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/teams/update_name/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
     <url>
-         <loc>https://nikhil0verma.github.io/godot-appwrite-client-sdk/teams/update_prefs/</loc>
+         <loc>https://nikhil0verma.github.io/Godot-Appwrite-client-SDK/teams/update_prefs/</loc>
          <lastmod>2026-07-03</lastmod>
     </url>
 </urlset>
